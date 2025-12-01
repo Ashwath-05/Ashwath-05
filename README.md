@@ -1,16 +1,38 @@
-## Hi there 👋
+ Hi, I'm Bala Ashwath 👋
 
-<!--
-**Ashwath-05/Ashwath-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 About Me
 
-Here are some ideas to get you started:
+I'm a trader, tech enthusiast, and engineering student passionate about building intelligent systems, automation tools, and trading-related applications. I mix trading logic with technology to create useful, real-world solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 💼 What I Do
+
+* 🔹 Forex trader
+* 🔹 EA / Algo strategy developer
+* 🔹 Build small ML, CV, and IoT projects
+
+
+ 🛠️ Tech Stack
+
+* **Languages:** Python, C/C++, MQL5, JavaScript
+* **Tools/Frameworks:** OpenCV, Pandas, NumPy, Arduino
+* **Trading:** MT5, algorithmic strategies, data analysis
+* **Hardware:** Arduino, sensors, LCD, buzzers
+
+ 📌 Featured Projects
+
+ 🟢 Smart Footboard Safety System (IoT)*
+ 🟢 Free Left Traffic Detection using OpenCV*
+ 🟢 EA using Custom Strategy (MQL5)*
+
+
+ 📈 Trading Journey
+
+Documenting my funded account progress, discipline, and growth. Sharing insights and code for algo tools and strategy testing.
+
+📬 Connect with Me
+
+* Instagram: @ash_tradinglogs
+* LinkedIn: www.linkedin.com/in/balaashwathb
+---
+
+Thanks for visiting! ⭐ If you like my projects, feel free to star the repos!
