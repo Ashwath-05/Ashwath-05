@@ -31,7 +31,7 @@ Documenting my funded account progress, discipline, and growth. Sharing insights
 
 📬 Connect with Me
 
-* Instagram: @ash_tradinglogs
+* Instagram: @balaashwathh
 * LinkedIn: www.linkedin.com/in/balaashwathb
 ---
 
